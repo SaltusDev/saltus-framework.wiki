@@ -6,7 +6,12 @@ Including the framework in your plugin
 ## Custom Post Types Models
 
 * Overview
-* Features
+* Features Overview
+  * Admin Columns
+  * Admin Filters
+  * Drag and Drop Reordering
+  * Duplicate
+  * Single Export
 * Supports
 * Labels
 * Options
