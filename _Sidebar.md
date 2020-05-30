@@ -1,9 +1,7 @@
-Work in progress. 
-
 ### Getting Started
-Including the framework in your plugin
+Including the framework
 
-### Custom Post Types Models
+### CPT Models
 
 * Overview
 * Features Overview
