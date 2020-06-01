@@ -3,7 +3,7 @@ Including the framework
 
 ### CPT Models
 
-* Overview
+* [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Custom-Post-Types-Model)
 * Features Overview
   * Admin Columns
   * Admin Filters
