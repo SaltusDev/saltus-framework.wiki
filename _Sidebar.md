@@ -10,7 +10,7 @@ Including the framework
   * Drag and Drop Reordering
   * Duplicate
   * Single Export
-* Supports
+* [Supports](https://github.com/SaltusDev/saltus-framework/wiki/Supports-parameter-for-Custom-Post-Type-Model)
 * Labels
 * Options
 * Meta
