@@ -5,7 +5,7 @@ Including the framework in your plugin
 
 ## Custom Post Types Models
 
-* Overview
+* [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Custom-Post-Types-Model)
 * Features Overview
   * Admin Columns
   * Admin Filters
