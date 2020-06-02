@@ -21,7 +21,7 @@
 * [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Taxonomy-Model)
 * [Associations](https://github.com/SaltusDev/saltus-framework/wiki/Taxonomy-Associations)
 * [Labels](https://github.com/SaltusDev/saltus-framework/wiki/Taxonomy-Labels)
-* Options
+* [Options](https://github.com/SaltusDev/saltus-framework/wiki/Taxonomy-Options)
 
 ### Filters and Hooks
 
