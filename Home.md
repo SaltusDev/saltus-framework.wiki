@@ -6,7 +6,7 @@ Work in progress.
 ## Custom Post Types Models
 
 * [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Custom-Post-Types-Model)
-* Features Overview
+* [Features Overview](https://github.com/SaltusDev/saltus-framework/wiki/Features-Overview)
   * Admin Columns
   * Admin Filters
   * Drag and Drop Reordering
