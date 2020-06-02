@@ -29,4 +29,24 @@ A model file should return one array or a multidimensional array of models to bu
         'name'     => 'movie',
         ];
 
+The above example will create a Custom Post Type 'movie'.
+
+Several models in same file:
+
+    return [
+    [
+        'type'     => 'cpt',
+        'name'     => 'movie',
+    ],
+    [
+            'type'         => 'category',
+            'name'         => 'genre',
+            'associations' => [
+                ‘movie’,
+            ],
+        ],
+    ];
+
+The above example will create a Custom Post Type 'movie' and a hierarchical Taxonomy 'genre' associated with the Custom Post Type 'movie'.
+
 Refer to the other documentation pages for more information on models.
