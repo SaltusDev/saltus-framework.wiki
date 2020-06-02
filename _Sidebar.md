@@ -13,7 +13,7 @@
 * [Supports](https://github.com/SaltusDev/saltus-framework/wiki/Supports-parameter-for-Custom-Post-Type-Model)
 * Labels
 * [Options](https://github.com/SaltusDev/saltus-framework/wiki/Options-parameter-for-Custom-Post-Type-Model)
-* Meta
+* [Meta](https://github.com/SaltusDev/saltus-framework/wiki/Meta)
 * Settings
 
 ### Taxonomies Models
