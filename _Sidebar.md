@@ -7,7 +7,7 @@
 * [Features Overview](https://github.com/SaltusDev/saltus-framework/wiki/Features-Overview)
   * [Admin Columns](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Columns)
   * [Admin Filters](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Filters)
-  * [Drag and Drop Reordering](https://github.com/SaltusDev/saltus-framework/wiki/Drag-and-Drop-Reordering)
+  * [Drag and Drop](https://github.com/SaltusDev/saltus-framework/wiki/Drag-and-Drop-Reordering)
   * [Duplicate](https://github.com/SaltusDev/saltus-framework/wiki/Duplicate)
   * [Single Export](https://github.com/SaltusDev/saltus-framework/wiki/Single-Export)
 * [Supports](https://github.com/SaltusDev/saltus-framework/wiki/Supports-parameter-for-Custom-Post-Type-Model)
