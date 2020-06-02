@@ -18,7 +18,7 @@
 
 ### Taxonomies Models
 
-* Overview
+* [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Taxonomy-Model)
 * Associations
 * Labels
 * Options
