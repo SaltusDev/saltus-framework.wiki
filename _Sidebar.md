@@ -25,5 +25,5 @@
 
 ### Filters and Hooks
 
-* saltus_models_path
-* saltus_models
+* [saltus_models_path](https://github.com/SaltusDev/saltus-framework/wiki/saltus_models_path-filter)
+* [saltus_models](https://github.com/SaltusDev/saltus-framework/wiki/saltus_models-filter)
