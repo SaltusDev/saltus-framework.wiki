@@ -20,7 +20,7 @@
 
 * [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Taxonomy-Model)
 * [Associations](https://github.com/SaltusDev/saltus-framework/wiki/Taxonomy-Associations)
-* Labels
+* [Labels](https://github.com/SaltusDev/saltus-framework/wiki/Taxonomy-Labels)
 * Options
 
 ### Filters and Hooks
