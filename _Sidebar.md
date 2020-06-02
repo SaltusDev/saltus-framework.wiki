@@ -6,7 +6,7 @@
 * [Overview](https://github.com/SaltusDev/saltus-framework/wiki/Overview-of-Custom-Post-Types-Model)
 * [Features Overview](https://github.com/SaltusDev/saltus-framework/wiki/Features-Overview)
   * [Admin Columns](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Columns)
-  * Admin Filters
+  * [Admin Filters](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Filters)
   * Drag and Drop Reordering
   * Duplicate
   * Single Export
