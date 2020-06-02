@@ -1,5 +1,5 @@
 ### Getting Started
-Including the framework
+[Including the framework](https://github.com/SaltusDev/saltus-framework/wiki/Including-the-Framework)
 
 ### CPT Models
 
