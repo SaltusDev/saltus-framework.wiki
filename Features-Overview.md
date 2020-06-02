@@ -3,11 +3,11 @@ Saltus offers several features. Some of them you just need to enable them with a
 
 Currently Saltus includes the following features:
 
-* dragAndDrop - will allow you to enable drag&drop in the admnistration list of entries to control the order of your custom post type entries;
-* duplicate - will add an extra action for each entry in the admnistration list to easily duplicate an existing entry;
-* single_export - will add an option in the edit screen of each entry to download a XML export file containing only that entry;
-* admin_cols - adds custom columns to the administration list of entries;
-* admin_filters - adds custom filters to the administration list of entries;
+* [dragAndDrop](https://github.com/SaltusDev/saltus-framework/wiki/Drag-and-Drop-Reordering) - will allow you to enable drag&drop in the admnistration list of entries to control the order of your custom post type entries;
+* [duplicate](https://github.com/SaltusDev/saltus-framework/wiki/Duplicate) - will add an extra action for each entry in the admnistration list to easily duplicate an existing entry;
+* [single_export](https://github.com/SaltusDev/saltus-framework/wiki/Single-Export) - will add an option in the edit screen of each entry to download a XML export file containing only that entry;
+* [admin_cols](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Columns) - adds custom columns to the administration list of entries;
+* [admin_filters](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Filters) - adds custom filters to the administration list of entries;
 
 Example:
 
