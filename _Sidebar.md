@@ -12,7 +12,7 @@
   * Single Export
 * [Supports](https://github.com/SaltusDev/saltus-framework/wiki/Supports-parameter-for-Custom-Post-Type-Model)
 * Labels
-* Options
+* [Options](https://github.com/SaltusDev/saltus-framework/wiki/Options-parameter-for-Custom-Post-Type-Model)
 * Meta
 * Settings
 
