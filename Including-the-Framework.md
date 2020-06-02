@@ -1,6 +1,6 @@
 The supported way of installing Saltus is via Composer.
 
-$ composer require SaltusDev/saltus-framework
+`$ composer require SaltusDev/saltus-framework`
 
 
 Once the framework is included in your plugin, you can initialize it the following way:
