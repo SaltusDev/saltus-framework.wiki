@@ -27,6 +27,11 @@ It should contain an array of metaboxes models. Simplified example:
 
 The above code will add 2 metaboxes, the first one containing multiple sections and the second one just one section. When multiple sections are added they will display in tabs.
 
+You can access their values the following way:
+
+	$info     = get_post_meta( $post_id, 'ts_info' );
+	$advanced = get_post_meta( $post_id, 'ts_advanced' );
+
 Saltus uses the [Codestar Framework](http://codestarframework.com/documentation/#/configurations?id=metabox-option-framework) to generate the metaboxes, so you can refer to their documentation for the available parameters for each metabox and each section of the metabox. 
 
 ## Fields
