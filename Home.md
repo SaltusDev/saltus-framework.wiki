@@ -1,7 +1,7 @@
 Work in progress. 
 
 ## Getting Started
-Including the framework in your plugin
+[Including the framework in your plugin](https://github.com/SaltusDev/saltus-framework/wiki/Including-the-Framework)
 
 ## Custom Post Types Models
 
