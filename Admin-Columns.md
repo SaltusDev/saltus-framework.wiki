@@ -1,6 +1,6 @@
 The `admin_cols` feature allows you to add custom table columns for the administration list of your custom post type entries.
 
-This feature is entirely based on the same feature added by the [Extended CPTs](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns) library. 
+This feature is entirely based on the same feature offered by the [Extended CPTs](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns) library. Props to them for developing this very useful library.
 
 You can refer to their documentation to check the available options.
 
