@@ -11,10 +11,10 @@
   * [Duplicate](https://github.com/SaltusDev/saltus-framework/wiki/Duplicate)
   * [Single Export](https://github.com/SaltusDev/saltus-framework/wiki/Single-Export)
 * [Supports](https://github.com/SaltusDev/saltus-framework/wiki/Supports-parameter-for-Custom-Post-Type-Model)
-* Labels
+* [Labels](https://github.com/SaltusDev/saltus-framework/wiki/Labels)
 * [Options](https://github.com/SaltusDev/saltus-framework/wiki/Options-parameter-for-Custom-Post-Type-Model)
 * [Meta](https://github.com/SaltusDev/saltus-framework/wiki/Meta)
-* Settings
+* [Settings](https://github.com/SaltusDev/saltus-framework/wiki/Settings)
 
 ### Taxonomies Models
 
