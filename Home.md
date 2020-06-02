@@ -2,20 +2,6 @@ Framework to help you develop WordPress plugins that are based on Custom Post Ty
 
 Built to make things easier and faster for developers with different skills. Add metaboxes, settings pages and other enhancements with just a few lines of code.
 
-### Features
-* Create Custom Post Types easily
-	* Control all labels and messages
-	* Add administration columns
-	* Add administration lists
-	* Add settings pages
-	* Add metaboxes
-	* Enable cloning
-	* Enable single entry export
-	* Enable drag&drop reordering
-* Create Taxonomies easily
-	* Control labels
-	* Associate with any existing post type
-
 ### Requirements
 
 Saltus Framework requires PHP 7.0+
