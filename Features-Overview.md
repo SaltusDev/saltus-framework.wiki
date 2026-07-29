@@ -3,11 +3,13 @@ Saltus offers several features. Some of them you just need to enable them with a
 
 Currently Saltus includes the following features:
 
-* [dragAndDrop](https://github.com/SaltusDev/saltus-framework/wiki/Drag-and-Drop-Reordering) - will allow you to enable drag&drop in the admnistration list of entries to control the order of your custom post type entries;
-* [duplicate](https://github.com/SaltusDev/saltus-framework/wiki/Duplicate) - will add an extra action for each entry in the admnistration list to easily duplicate an existing entry;
+* [draganddrop](https://github.com/SaltusDev/saltus-framework/wiki/Drag-and-Drop-Reordering) - will allow you to enable drag&drop in the administration list of entries to control the order of your custom post type entries;
+* [duplicate](https://github.com/SaltusDev/saltus-framework/wiki/Duplicate) - will add an extra action for each entry in the administration list to easily duplicate an existing entry;
 * [single_export](https://github.com/SaltusDev/saltus-framework/wiki/Single-Export) - will add an option in the edit screen of each entry to download a XML export file containing only that entry;
 * [admin_cols](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Columns) - adds custom columns to the administration list of entries;
 * [admin_filters](https://github.com/SaltusDev/saltus-framework/wiki/Admin-Filters) - adds custom filters to the administration list of entries;
+* [quick_edit](https://github.com/SaltusDev/saltus-framework/wiki/Quick-Edit) - adds custom fields to the quick edit screen;
+* [remember_tabs](https://github.com/SaltusDev/saltus-framework/wiki/Remember-Tabs) - persists active tab state in admin settings pages;
 
 Example:
 
@@ -16,9 +18,11 @@ Example:
 		'type'         => 'cpt',
 		'name'         => 'book',
 		'features'     => [
-			'dragAndDrop'   => true,
+			'draganddrop'   => true,
 			'duplicate'     => true,
 			'single_export' => true,
+			'quick_edit'    => true,
+			'remember_tabs' => true,
 			'admin_cols'    => array(
 				'featured_image' => array(
 					'title'          => 'Image',

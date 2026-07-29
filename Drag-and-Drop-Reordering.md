@@ -9,6 +9,6 @@ Example:
 		'type'         => 'cpt',
 		'name'         => 'book',
 		'features'     => [
-			'dragAndDrop'   => true,
+			'draganddrop'   => true,
 		],
 	];

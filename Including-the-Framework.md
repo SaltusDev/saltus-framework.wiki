@@ -1,24 +1,35 @@
 The supported way of installing Saltus is via Composer.
 
-`$ composer require SaltusDev/saltus-framework`
+```bash
+composer require saltus/framework
+```
 
 
 Once the framework is included in your plugin, you can initialize it the following way:
 
-    if ( class_exists( \Saltus\WP\Framework\Core::class ) ) {
+```php
+$autoload = __DIR__ . '/vendor/autoload.php';
+if ( is_readable( $autoload ) ) {
+    require_once $autoload;
+}
 
-      /*
-      * The path to the plugin root directory is mandatory,
-      * so it loads the models from a subdirectory.
-      */
-      $framework = new \Saltus\WP\Framework\Core( dirname( __FILE__ ) );
-      $framework->register();
+if ( class_exists( \Saltus\WP\Framework\Core::class ) ) {
 
-      /**
-       * Initialize plugin after this
-       */
+    /*
+     * The path to the plugin root directory is mandatory,
+     * so it loads the models from a subdirectory.
+     * The second parameter (plugin bootstrap file) enables
+     * activation/deactivation hooks.
+     */
+    $framework = new \Saltus\WP\Framework\Core( dirname( __FILE__ ), __FILE__ );
+    $framework->register();
 
-	}
+    /**
+     * Initialize plugin after this
+     */
+
+}
+```
 
 The framework will search for a model file, by default in the folder `src/models`. This can be changed using a filter. You can name your model file whatever you want.
 
