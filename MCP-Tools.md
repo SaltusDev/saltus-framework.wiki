@@ -2,6 +2,8 @@
 
 Saltus Framework exposes 18 WordPress-native MCP/Abilities tools.
 
+> **Agent skill:** [Download the Saltus MCP Skill](https://raw.githubusercontent.com/SaltusDev/saltus-framework/main/.agents/skills/saltus-mcp/SKILL.md) — a ready-to-use `SKILL.md` for connecting AI agents to `saltus/*` abilities.
+
 | Tool | Ability | REST request | Description |
 |------|---------|--------------|-------------|
 | `create_post` | `saltus/create-post` | `POST /wp/v2/posts` | Create a new post in any registered Custom Post Type |

@@ -4,6 +4,8 @@ This guide is for WordPress-native MCP/Abilities clients that consume Saltus Fra
 
 Saltus registers `saltus/*` abilities inside WordPress. Clients should treat the ability definitions as the source of truth for available tools, input schemas, permissions, and transport metadata.
 
+> **Agent skill:** [Download the Saltus MCP Skill](https://raw.githubusercontent.com/SaltusDev/saltus-framework/main/.agents/skills/saltus-mcp/SKILL.md) — a ready-to-use `SKILL.md` for connecting AI agents to `saltus/*` abilities.
+
 ## Client Goals
 
 A good Saltus MCP client should:

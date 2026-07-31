@@ -71,3 +71,4 @@ See [Feature Gating](https://github.com/SaltusDev/saltus-framework/wiki/Feature-
 - [MCP Tools Reference](https://github.com/SaltusDev/saltus-framework/wiki/MCP-Tools) — full parameter details for every tool
 - [MCP Client Integration](https://github.com/SaltusDev/saltus-framework/wiki/MCP-Clients) — integration guide, workflow, and anti-patterns
 - [Feature Gating](https://github.com/SaltusDev/saltus-framework/wiki/Feature-Gating) — per-model MCP tool visibility
+- [Download the Saltus MCP Skill](https://raw.githubusercontent.com/SaltusDev/saltus-framework/main/.agents/skills/saltus-mcp/SKILL.md) — agent skill for connecting AI clients to `saltus/*` abilities
